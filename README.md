@@ -77,7 +77,7 @@
   - Express
   
   <a href="https://github.com/JRodriguez-Luna/MindBloom">View Code</a> | 
-  <a href="https://mindbloom-app.example.com">Live Demo</a>
+  <a href="http://ec2-3-23-82-189.us-east-2.compute.amazonaws.com/">Live Demo</a>
 </details>
 
 ---
