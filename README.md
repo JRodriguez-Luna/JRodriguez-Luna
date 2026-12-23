@@ -10,9 +10,7 @@
 
 <a href="https://github.com/JRodriguez-Luna/anigui"><b>▶ View code</b></a> &nbsp;·&nbsp; <a href="https://github.com/JRodriguez-Luna/anigui/releases/latest"><b>⬇ Download for macOS</b></a>
 
-<a href="https://github.com/JRodriguez-Luna/MindBloom"><img src="assets/quest-mindbloom.svg" width="840" alt="MindBloom, cleared quest: a wellness app for daily mood logs, challenges and streaks that grow a plant. Built with React, TypeScript, Express and PostgreSQL." /></a>
-
-<a href="https://github.com/JRodriguez-Luna/MindBloom"><b>▶ View code</b></a>
+<img src="assets/quest-mindbloom.svg" width="840" alt="MindBloom, cleared quest: a wellness app for daily mood logs, challenges and streaks that grow a plant. Built with React, TypeScript, Express and PostgreSQL." />
 
 <img src="assets/h-inventory.svg" width="840" alt="Inventory" />
 
